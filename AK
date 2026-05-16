@@ -1,0 +1,23 @@
+
+*
+
+Name : aeliya haider
+Address : gulistan iqbal 
+Contact Number : 0909
+Age : 21
+Sex : M
+Blood Group : A+
+Any Major disease suffered earlier : no 
+Patient ID : 123
+
+*
+
+Description of Sat May 16 21:53:38 2026
+
+Symptoms : ii
+Diagnosis : kk
+Medicines : ll
+Addmission Required? : ss
+Type of ward : aa
+
+*
